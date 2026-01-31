@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Kings - Menu</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #d32f2f; color: white; text-align: center; padding: 2rem; }
+        nav { background-color: #333; padding: 1rem; text-align: center; }
+        nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #d32f2f; }
+        .menu { display: flex; flex-wrap: wrap; justify-content: space-around; padding: 2rem; max-width: 1200px; margin: auto; }
+        .menu-item { background: white; margin: 1rem; padding: 1rem; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        .menu-item img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; }
+        @media (max-width: 768px) { .menu { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Burger Kings Menu</h1>
+        <p>Flame-Grilled Perfection Awaits</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <section class="menu">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Whopper Burger">
+            <h3>Whopper Burger</h3>
+            <p>Flame-grilled beef patty with lettuce, tomato, onions, pickles, and mayo on a sesame seed bun.</p>
+            <p><strong>$5.99</strong></p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1551782450-17144efb5723?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Chicken Burger">
+            <h3>Crispy Chicken Burger</h3>
+            <p>Crispy fried chicken breast with lettuce, mayo, and pickles on a toasted bun.</p>
+            <p><strong>$6.49</strong></p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Veggie Burger">
+            <h3>Veggie Burger</h3>
+            <p>Plant-based patty with avocado, lettuce, tomato, and vegan mayo.</p>
+            <p><strong>$5.49</strong></p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Fries">
+            <h3>French Fries</h3>
+            <p>Golden, crispy fries seasoned with sea salt.</p>
+            <p><strong>$2.99</strong></p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Milkshake">
+            <h3>Chocolate Milkshake</h3>
+            <p>Creamy chocolate shake topped with whipped cream.</p>
+            <p><strong>$3.99</strong></p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 Burger Kings. All rights reserved.</p>
+    </footer>
+</body>
+</html>
